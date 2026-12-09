@@ -1,91 +1,104 @@
 navbar_entries:
-  - title: the group
-    url: people
-    
-  - title: contacts
-    url: contact
+  - title: About
+    url: /about
+  - title: Research
+    url: /#research
+  - title: People
+    url: /people
+  - title: PhD theses
+    url: /PhDtheses
+  - title: Contact
+    url: /contact
 
 project_entries:
   - title: Theory and Simulations of Nucleation
-    url: nucleation
-    
+    url: /nucleation
+    desc: Mechanisms, rates and finite-size effects in the formation of new phases.
+
   - title: Crystallization Collective Variables
-    url: crystallizationCVs
+    url: /crystallizationCVs
+    desc: Descriptors and learned reaction coordinates for studying crystal nucleation.
 
   - title: Conformational Flexibility of Organic Molecules in Solution
-    url: conformational
+    url: /conformational
+    desc: Mapping conformers and their populations in solution and at interfaces.
 
   - title: Beyond Lattice Energy landscapes in Crystal Structure Prediction
-    url: beyondLatticeEnergy
+    url: /beyondLatticeEnergy
+    desc: Finite-temperature stability and polymorph selection beyond static lattice energies.
 
   - title: Controlling Chemical Potential in finite-sized simulations with CμMD
-    url: cmumd
+    url: /cmumd
+    desc: Maintaining solution composition while interfaces grow, dissolve or adsorb molecules.
 
   - title: Enhanced Sampling Method Development
-    url: enhanced
+    url: /enhanced
+    desc: Methods for rare events, free-energy reconstruction and convergence assessment.
 
-  - title: Generative Modelling for Free Energy Calculations
-    url: machine-learning-enhanced-FreeEnergy
+  - title: Generative Thermodynamics
+    url: /machine-learning-enhanced-FreeEnergy
+    desc: Normalising flows for crystal free energies, entropy and polymorph stability.
 
   - title: Reaction Rates from Enhanced Sampling
-    url: reaction_rates_from_enhanced_sampling
+    url: /reaction_rates_from_enhanced_sampling
+    desc: Molecular mechanisms and reaction kinetics in explicit solvent.
 
 old_project_entries:
   - title: PSSP II online notes
     url: https://msalvalaglio.github.io/PSSP_notebook/index.html#
-    desc: Online notes for the UCL PSSI course, with notebook & exercises 
+    desc: Process modelling notes with worked notebooks and exercises.
     highlight: teaching
 
   - title: Molecular Thermodynamics online notes
     url: https://msalvalaglio.github.io/Molecular_Thermodynamics_Notebook/index.html
-    desc: An open source landing website with supporting pages and integrated blog
+    desc: Molecular thermodynamics teaching notes with worked examples and exercises.
     highlight: teaching
-    
+
   - title: PyPol
     url: https://github.com/mme-ucl/pypol
     desc: Python-based implementation of the workflow described in Francia et al. CG&D 2020
     highlight: source + documentation
-    
+
   - title: Mean Force Integration
     url: https://github.com/mme-ucl/MFI
-    desc: Python implementation of the MFI method, described in Marinova et al. JPC 2019
+    desc: Python implementation of the MFI method, described in Marinova and Salvalaglio, JCP 2019
     highlight: source + examples
-    
+
   - title: CmuMD
     url: https://github.com/mme-ucl/CmuMD
-    desc: Implementation for PLUMED2 of the CmuMD algorithm, described in Perego et al. JPC 2015
+    desc: Implementation for PLUMED2 of the CmuMD algorithm, described in Perego et al. JCP 2015
     highlight: source + documentation + tutorial
 
   - title: NNucleate
     url: https://github.com/mme-ucl/NNucleate
-    desc: Approximate expensive nucleation collective variables as described in Dietrich et al. JCTC 2023. 
-    highlight: source + documentation 
+    desc: Approximate expensive nucleation collective variables as described in Dietrich et al. JCTC 2023.
+    highlight: source + documentation
 
   - title: LLPS in N-constrained ensembles
     url: https://github.com/mme-ucl/confined_LLPS
-    desc: Postprocess liquid-droplet nucleation simulations (& experiments) to extract information from steady-state system configurations. 
-    highlight: example notebooks 
+    desc: Postprocess liquid-droplet nucleation simulations (& experiments) to extract information from steady-state system configurations.
+    highlight: example notebooks
 
   - title: NaCl(aq) nucleation rates
     url: https://github.com/mme-ucl/NaCl_water_Nucleation_Rates
-    desc: A collection of NaCl(aq) nucleation rate estimates, featured in Finney and Salvalaglio, WIREs 2023. 
+    desc: A collection of NaCl(aq) nucleation rate estimates, featured in Finney and Salvalaglio, WIREs 2023.
     highlight: dataset + notebook
-  
+
   - title: Critical micelle concentration prediction models with uncertainty quantification.
     url: https://github.com/a-ws-m/CaMCaNN
-    desc: Source code, notebooks, and paper as reported in "Analyzing the Accuracy of Critical Micelle Concentration Predictions using Deep Learning" A Moriarty et al. JCTC 2023. 
+    desc: Source code, notebooks, and paper as reported in "Analyzing the Accuracy of Critical Micelle Concentration Predictions using Deep Learning" A Moriarty et al. JCTC 2023.
     highlight: source + example notebooks
 
   - title: FEcrys
     url: https://github.com/E471r/FEcrys
-    desc: Source code, notebooks, and paper as reported in "Analyzing the Accuracy of Critical Micelle Concentration Predictions using Deep Learning" E Olehnovics et al. ChemRxiv2025
+    desc: Normalising-flow models and notebooks for molecular crystal free-energy calculations.
     highlight: source + example notebooks
-    
-  - title: Clathrate Hydrate Classification 
+
+  - title: Clathrate Hydrate Classification
     url: https://github.com/mme-ucl/clathrate_hydrate_classification
     desc: Source code, notebooks, and paper as reported in "Unsupervised classification of local clathrate hydrate structures" X Cai, A Striolo, M Salvalaglio, The Journal of Physical Chemistry C 130 (8), 3074-3084
     highlight: source + example notebooks
-    
+
 footer_entries:
 
   - title: github
@@ -101,8 +114,8 @@ misc_entries:
     url: https://orcid.org/0000-0003-3371-2090
 
   - title: PhD theses
-    url: PhDtheses
-    
+    url: /PhDtheses
+
 
 
 

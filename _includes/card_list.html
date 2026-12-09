@@ -1,8 +1,8 @@
-<ul class="horizontal-list">
+<ul class="card-list">
   {% for item in include.collection %}
 
     <li class="card">
-      <a href="{{ item.url }}">
+      <a href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}">
         <span class="header">
           {{ item.title }}
 
@@ -12,9 +12,7 @@
 
         </span>
 
-        <hr />
-
-        {% if item.desc != false %}
+        {% if item.desc %}
         <p class="body">
           {{ item.desc }}
         </p>

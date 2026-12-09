@@ -1,0 +1,8 @@
+.DS_Store
+.bundle/
+.ipynb_checkpoints/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+_site/
+vendor/

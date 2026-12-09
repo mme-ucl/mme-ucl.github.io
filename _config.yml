@@ -1,7 +1,7 @@
 title: Molecular Modelling & Engineering Group
-author: msalvalaglio
+author: Molecular Modelling & Engineering Group
 url: https://mme-ucl.github.io # root address of the site
-description: We are a research group based in the Department of Chemical Engineering @ University College London. We work at the interface between computational physical chemistry and chemical engineering. Our research is focused on the application of molecular simulation methods to tackle problems in chemical and biochemical engineering.
+description: We use molecular simulation, statistical thermodynamics and machine learning to understand how molecules assemble, transform and determine material properties. We are based in the Department of Chemical Engineering at University College London.
 
 permalink: /:slug
 
@@ -33,12 +33,35 @@ theme_config:
   # options for "home" page
   home:
     title_projects: Research Themes
-    title_misc_list: Publications
+    title_misc_list: Publications & PhD theses
     title_blog: Blog
     title_old_projects: Code, Tutorials, Documentation & Notes
 
-soopr:
-  publish_token: "" # sign up at https://www.soopr.co to get your publish token and personalize share and reaction options
+soopr: false
+
+# Keep the theme's demonstration posts and documentation out of the group site.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      published: false
+
+exclude:
+  - README.md
+  - LICENSE.txt
+  - Gemfile
+  - Gemfile.lock
+  - moonwalk.gemspec
+  - blog.html
+  - github_pages.md
+  - moonwalk_on_windows.md
+  - docs
+  - bin
+  - vendor
+  - _screenshots
+  - .bundle
+  - .ipynb_checkpoints
 
 highlighter: rouge
 

@@ -2,7 +2,7 @@
   {% for item in include.collection %}
     <li>
     {% if item.url != false %}
-      <a href="{{ item.url }}">{{ item.title }}</a>
+      <a href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}">{{ item.title }}</a>
     {% else %}
       {{ item.title }}
     {% endif %}
