@@ -1,5 +1,8 @@
 <nav class="site-nav" aria-label="Main navigation">
-  <a class="site-name" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>MME · UCL</a>
+  <a class="site-name" href="{{ '/' | relative_url }}" aria-label="MME group, University College London"{% if page.url == '/' %} aria-current="page"{% endif %}>
+    <span class="site-wordmark" aria-hidden="true">m<span>m</span>e<span class="wordmark-dot">.</span></span>
+    <span class="site-affiliation" aria-hidden="true">UCL</span>
+  </a>
   <ul class="horizontal-list">
     {% for item in site.data.home.navbar_entries %}
       <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
