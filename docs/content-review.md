@@ -39,3 +39,30 @@ The previously empty nucleation review link now points to the [published review]
 - Optionally expand Fabienne's and Harveen's short research descriptions with approved career biographies.
 
 These notes are excluded from the published website.
+
+## Thesis link checks — 11 December 2026
+
+All 11 thesis title links were checked against UCL Discovery. Each points to the expected author, thesis title and year; no replacement record links were needed. Florian Dietrich's record was confirmed through UCL's indexed record after the first direct web-reader request failed.
+
+| Researcher | Verified UCL Discovery record |
+| --- | --- |
+| Will Wood | [10224787](https://discovery.ucl.ac.uk/id/eprint/10224787/) |
+| Edgar Olehnovics | [10226229](https://discovery.ucl.ac.uk/id/eprint/10226229/) |
+| Alex Moriarty | [10225721](https://discovery.ucl.ac.uk/id/eprint/10225721/) |
+| Xinrui Cai | [10215934](https://discovery.ucl.ac.uk/id/eprint/10215934/) |
+| Antoniu Bjola | [10211903](https://discovery.ucl.ac.uk/id/eprint/10211903/) |
+| Alex Ferreira | [10212112](https://discovery.ucl.ac.uk/id/eprint/10212112/) |
+| Florian Dietrich | [10209068](https://discovery.ucl.ac.uk/id/eprint/10209068/) |
+| Nicholas Francia | [10149865](https://discovery.ucl.ac.uk/id/eprint/10149865/) |
+| Loukas Kollias | [10098510](https://discovery.ucl.ac.uk/id/eprint/10098510/) |
+| Veselina Marinova | [10094554](https://discovery.ucl.ac.uk/id/eprint/10094554/) |
+| Ilaria Gimondi | [10094974](https://discovery.ucl.ac.uk/id/eprint/10094974/) |
+
+This checks the repository records linked by the website, rather than guaranteeing access to every thesis PDF. Xinrui Cai's indexed record still displays an access restriction ending on 1 November 2026, although that date has passed. The PDF could not be opened with the web reader, so current full-text availability remains unconfirmed. The abstract is available on the public repository record.
+
+## Full thesis abstracts — 11 December 2026
+
+- Added the complete repository abstracts for Will Wood and Edgar Olehnovics, using the same expandable layout as the other entries.
+- Replaced Alex Moriarty's shortened abstract with the complete deposited version, including the omitted aggregation free-energy methods and Aerosol-OT introduction.
+- Added source, author and CC BY-NC 4.0 attribution to these three reproduced abstracts. UCL Discovery identifies their original thesis content as licensed under CC BY-NC 4.0.
+- All 11 thesis entries now contain both a short summary and an expandable full abstract.

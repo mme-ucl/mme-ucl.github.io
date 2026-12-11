@@ -5,7 +5,7 @@ page_class: theses
 description: Doctoral research from the Molecular Modelling & Engineering group at UCL.
 ---
 
-Explore doctoral research from the MME group. Thesis titles link to UCL Discovery, where you can find the repository record and full text. Recent entries use the titles and years recorded there.
+Explore doctoral research from the MME group. Thesis titles link to UCL Discovery, where you can find the repository record and available full text. Recent entries use the titles and years recorded there.
 
 [2026](#will-wood-2026) · [2025](#xinrui-cai-2025) · [2022](#nicholas-francia-2022) · [2020](#loukas-kollias-2020)
 
@@ -16,6 +16,26 @@ Explore doctoral research from the MME group. Thesis titles link to UCL Discover
 ### [Expanding Crystal Structure Prediction as Applied to Sulfadiazine and Sulfamerazine](https://discovery.ucl.ac.uk/id/eprint/10224787/)
 
 This thesis combines crystal structure prediction, finite-temperature molecular dynamics and electronic-structure calculations to investigate two sulfonamide antibiotics with contrasting polymorphic behaviour. PyPol is used to reduce the set of predicted structures by identifying forms that persist at finite temperature. Computational predictions are connected with experimental screening, including the characterisation of additional sulfamerazine forms and a sulfadiazine–sulfamerazine solid solution.
+
+<details markdown="1">
+<summary>Read the full abstract</summary>
+
+Crystal structure prediction (CSP) has emerged as a valuable complement to experimental solid-form screening in the pharmaceutical industry, offering a computational route to explore polymorphism. However, CSP usually generates many more hypothetical structures than observed, partially from the neglect of temperature effects.
+
+This thesis expands the application of CSP to two chemically similar sulfonamide antibiotics, sulfadiazine (SDZ) and sulfamerazine (SMZ), which display contrasting polymorphic behaviour despite their chemical similarity. The work in this thesis has expanded the number of known SMZ polymorphs from three to five, whereas SDZ is known to crystallise in only a single form.
+
+Using CSP in combination with first-principles methods and finite-temperature molecular dynamics provides insight into the differing crystallisation behaviour of SDZ and SMZ. Initial CSP searches generated a set of candidate structures for further analysis. To address the inherent overprediction problem, the finite-temperature molecular dynamics workflow PyPol was employed to simulate temperature-induced transformations and identify persistent low-energy forms.
+
+This approach reduced the number of CSP_0 candidates by approximately half, highlighting structures more likely to be experimentally accessible and leading to the identification of a probable new SMZ polymorph. This form (Form IV) was subsequently reported independently by another laboratory during our experimental studies.
+
+Periodic dispersion-corrected density functional theory geometry optimisations refined the relative stabilities of selected structures and harmonic phonon calculations provided zero-point and finite-temperature free energy corrections, enabling thermodynamic ranking of polymorphs. Experimentally, hypothetical CSP structures were targeted using templating by sublimation, leading to the discovery of a novel solid solution of SDZ and SMZ, SMZ-IV [SMZ:SDZ].
+
+Further work verifying the thermodynamic stability of SMZ polymorphs contributed to the identification of a new high-temperature stable form V. This thesis demonstrates that integrating CSP with molecular dynamics, accurate electronic-structure methods, and experimental strategies can yield more realistic mappings of the polymorphic landscapes of small drug molecules.
+
+<p><small>Abstract © William Peter Wood 2025. Reproduced from <a href="https://discovery.ucl.ac.uk/id/eprint/10224787/">UCL Discovery</a> under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</small></p>
+
+</details>
+
 
 </section>
 
@@ -28,6 +48,22 @@ This thesis combines crystal structure prediction, finite-temperature molecular 
 ### [Introducing Machine Learning into the Free Energy Ranking of Molecular Polymorphs](https://discovery.ucl.ac.uk/id/eprint/10226229/)
 
 Normalising flows are developed to make molecular crystal free-energy calculations more efficient. The thesis uses learned invertible maps for targeted free-energy perturbation and tests the approach across several pharmaceutical and model molecular crystals. The work connects statistical mechanics with generative modelling to improve polymorph stability predictions while reducing the cost of conventional free-energy calculations.
+
+<details markdown="1">
+<summary>Read the full abstract</summary>
+
+In research and development of active pharmaceutical ingredients (APIs), computational prediction of thermodynamic stability of different polymorphic crystal forms contributes an important part of identifying the most favourable API formulation, that is stable across the relevant physical conditions during manufacture and storage.
+
+A series of anharmonic free energy calculations, for example, using the Einstein crystal method (ECM), can yield an accurate phase diagram, quantifying the polymorph stability at any temperature and pressure of interest. However, ECM and other classical free energy perturbation (FEP) methods are computationally expensive to deploy in large crystal landscapes. This project aims to reduce the computational cost of running FEP calculations in API crystals.
+
+This aim is addressed by implementing targeted FEP (TFEP), based on machine learned bijective maps, known as normalising flows. The project develops a straightforward yet effective normalising flow architecture that enables accurate and robust implementation of TFEP across a representative range of polymorphic molecular crystals. This is demonstrated in Succinic Acid, Sulfamerazine, Veliparib, Mivebresib, and ABT072, in supercells containing between 16 and 32 molecules.
+
+While further work remains in generalising the approach to larger and more diverse systems, the method already demonstrates superior cost-effectiveness of TFEP in conformationally complex molecular crystals. By combining the rigour of statistical mechanics and expressivity of machine learning, this approach advances free energy prediction toward automation and high-throughput applications in molecular and materials design.
+
+<p><small>Abstract © Edgar Olehnovics 2026. Reproduced from <a href="https://discovery.ucl.ac.uk/id/eprint/10226229/">UCL Discovery</a> under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</small></p>
+
+</details>
+
 
 </section>
 
@@ -42,32 +78,17 @@ Molecular simulation, coarse-grained surfactant models and machine learning are 
 <details markdown="1">
 <summary>Read the full abstract</summary>
 
-Herbicide retention on leaf surfaces is a critical challenge in agricultural
-chemistry, with significant economic and environmental implications. This thesis
-integrates molecular simulation, coarse-grained (CG) model development, and
-machine learning to address the design of surfactants that enhance droplet
-adhesion and reduce dynamic surface tension (DST). A series of CG models for
-Aerosol-OT (AOT) is developed and validated against experimental observables,
-enabling the first computational observation of micelle-to-vesicle transitions
-for this surfactant.
-The physical processes underlying surfactant adsorption are discussed, and CG
-simulations of AOT are used to estimate the kinetics of different competing
-pathways to adsorption. A model of a leaf surface based on the alkane octacosane
-is developed, and the adsorption of AOT vesicles on this surface is
-investigated. Evidence is presented for the importance of vesicle hemifusion to
-rapid DST reduction.
-Machine learning approaches, including graph neural networks (GNNs) and Gaussian
-processes (GPs), are applied to surfactant datasets for critical micelle
-concentration prediction, outperforming traditional methods and providing
-principled uncertainty quantification. It is shown that dimensionality reduction
-of the GNN latent space facilitates chemical space analysis and interpretation
-of surfactant similarity.
-The combined simulation and data-driven framework described here establishes a
-robust methodology for surfactant design, with direct applications to
-agricultural formulation development. These findings contribute to a deeper
-understanding of molecular mechanisms underlying droplet retention and provide a
-foundation for future empirical and computational research in surfactant
-science.
+Herbicide retention on leaf surfaces is a critical challenge in agricultural chemistry, with significant economic and environmental implications. This thesis integrates molecular simulation, coarse-grained (CG) model development, new methods for aggregation free energy calculations, and machine learning to address the design of surfactants that enhance droplet adhesion and reduce dynamic surface tension (DST).
+
+Among other promising chemicals, Aerosol-OT (AOT) has shown exceptional performance in this regard; however, the mechanisms of its action are not fully known. To fill this knowledge gap, a series of CG models for AOT are developed and validated against experimental observables, enabling the first computational observation of micelle-to-vesicle transitions for this surfactant.
+
+The physical processes underlying surfactant adsorption are investigated, and CG simulations of AOT are used to estimate the kinetics of different competing pathways to adsorption. A model of a leaf surface based on the alkane octacosane is developed, and the adsorption of AOT vesicles on this surface is investigated. Evidence is presented for the importance of vesicle hemifusion to rapid DST reduction.
+
+Machine learning approaches, including graph neural networks (GNNs) and Gaussian processes (GPs), are applied to surfactant datasets for critical micelle concentration prediction, outperforming traditional methods and providing principled uncertainty quantification. It is shown that dimensionality reduction of the GNN latent space facilitates chemical space analysis and interpretation of surfactant similarity.
+
+The combined simulation and data-driven framework described here establishes a robust methodology for surfactant design, with direct applications to agricultural formulation development. These findings contribute to a deeper understanding of molecular mechanisms underlying droplet retention and provide a foundation for future empirical and computational research in surfactant science.
+
+<p><small>Abstract © Alexander Moriarty 2026. Reproduced from <a href="https://discovery.ucl.ac.uk/id/eprint/10225721/">UCL Discovery</a> under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</small></p>
 
 </details>
 

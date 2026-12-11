@@ -55,6 +55,8 @@ Antonis joined the MME group as a PhD researcher in October 2026. He obtained hi
 
 **Prof Antonio Buffo** (Politecnico di Torino)
 
+**Margherita Vacchini**
+
 ## Undergraduates:
 
 **Yeni Oduwaiye** Summer Research Intern
